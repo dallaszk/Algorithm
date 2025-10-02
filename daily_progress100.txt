@@ -1,0 +1,146 @@
+7.22 6
+1.两数之和->strs+hashRelated->TwoSum
+49.字母异位词分组->strs+hashRelated->GroupAnagrams
+128.最长连续序列->hashRelated->LongestConsecutive
+283.移动零->doublePoints->MoveZeroes
+11.盛最多水的容器->doublePoints->ContainerWithMostWater
+15.三数之和->doublePoints(先排序)->ThreeSum
+
+7.23 3
+42.接雨水->doublePoints->TrappingRainWater
+3.无重复字符的最长子串->slide_window+set->LengthOfLongestSubstring
+438.找到字符串中所有字母异位词->slide_window+计数->FindAnagrams
+
+7.24 2
+560.和为K的子数组->hashRelated+prefix（pre-k）->SubarraySum
+239.滑动窗口最大值->queueRelated->MaxSlidingWindow  //难题，重点看一下
+
+7.28 4
+76.最小覆盖子串->slide_window+hashMap->MinWindow  //难题，重点看一下
+53.最大子数组和->dynamicProgramming->MaxSubArray
+56.合并区间->strs+sortStart+linkList->MergedRange
+189.旋转数组->strs->Rotate
+
+7.29 3
+238.除自身以外数组的乘积->strs+左右列表->ProductExceptSelf //考前记一记
+41.缺失的第一个正数->strs+hashRelated(将对应的数摆在相应位置)->FirstMissingPositive // 难题，重点看一下
+73.矩阵置零->matrix(第一行和第一列充当标记)->SetZeroes
+
+7.30 2
+54.螺旋矩阵->matrix(边界)->SpiralOrder
+48.旋转图像->matrix(初始都是零，这个的i和j由下一个的j和i决定)->Rotate
+
+7.31 3
+160.相交链表->linkList_(对齐)->GetIntersectionNode
+206.反转链表->linkList_(头插-本质是两个链表+三个指针)->ReverseList
+234.回文链表->linkList_(快慢指针找中点)+反转链表->IsPalindrome
+
+8.1 6
+141.环形链表->linkList_(快慢指针)->HasCycle
+142.环形链表II->linkList_新指针从头追上慢指针->DetectCycle
+21.合并两个有序链表->linkList_->MergeTwoLists
+2.两数相加->linkList_->AddTwoNumbers
+19.删除链表的倒数第N个节点->linkList_(快慢指针)->RemoveNthFromEnd
+24.两两交换链表中的节点->linkList_(递归或多搞几个指针)->SwapPairs
+
+8.4 2
+25.K个一组翻转链表->linkList_头插+记录下一个指针->ReverseKGroup
+138.复制带随机指针的链表->linkList_哈希表对应(原链表|新链表)->CopyRandomList
+
+8.5 5
+148.排序链表->linkList_归并排序->SortList //难题，重点看一下
+23.合并K个升序链表->linkList_k记录向上取整后的长度->MergeKLists
+146.LRU缓存机制->hashRelated双向链表+哈希表->LRUCache
+94.二叉树的中序遍历->treeCate_递归+迭代->Theory
+104.二叉树的最大深度->treeCate_递归->MaxDepth
+
+8.6 6
+226.翻转二叉树->treeCate_递归->InvertTree //简单
+101.对称二叉树->treeCate_递归->IsSymmetric
+543.二叉树的直径->treeCate_递归->DiameterOfBinaryTree
+102.二叉树的层序遍历->treeCate_队列->LevelOrder  //简单
+108.将有序数组转换为二叉搜索树->treeCate_递归+中序遍历->SortedArrayToBST
+98.验证二叉搜索树->treeCate_递归+中序遍历->IsValidBST
+
+8.7 5
+230.二叉搜索树中第K小的元素->treeCate_递归+中序遍历->KthSmallest
+199.二叉树的右视图->treeCate_层序遍历->RightSideView
+114.二叉树展开为链表->treeCate_找前缀接根右->Flatten
+105.从前序与中序遍历序列构造二叉树->treeCate_递归+分割->BuildTree
+437.路径总和III->treeCate_前缀和+回溯->PathSum  // 难题，重点看一下
+
+8.11 4
+236.二叉树的最近公共祖先->treeCate_记录父节点->LowestCommonAncestor
+124.二叉树中的最大路径和->treeCate_递归+全局变量->MaxPathSum //难题，重点看一下
+200.岛屿数量->bfs_队列+广度优先->NumIslands
+994.腐烂的橘子->bfs_队列+方向数组->OrangesRotting
+
+8.16 6
+207.课程表->bfs_拓扑排序->gridCate->CanFinish
+208.实现Trie(前缀树)->gridCate->Trie
+46.全排列->backtracking_回溯->backtracking->Permutation
+78.子集->backtracking_回溯->backtracking->Subsets
+17.电话号码的字母组合->backtracking_回溯->backtracking->LetterCombinations
+39.组合总和->backtracking_回溯+用remain->backtracking->CombinationSum
+
+8.17 4
+22.括号生成->backtracking_回溯->backtracking->GenerateParenthesis
+79.单词搜索->backtracking_回溯->backtracking->ExistWord
+131.分割回文串->backtracking_回溯+记忆化搜索/剪枝->backtracking->Partition
+51.N皇后->backtracking_回溯->backtracking->SolveNQueens
+
+8.18 5
+35.搜索插入位置->binarySearch->SearchInsert
+74.搜索二维矩阵->binarySearch->SearchMatrix
+34.在排序数组中查找元素的第一个和最后一个位置->binarySearch->SearchRange
+33.搜索旋转排序数组->binarySearch->Search
+153.寻找旋转排序数组中的最小值->binarySearch->FindMin
+
+8.19 3
+20.有效的括号->stack->ValidParentheses
+155.最小栈->stack+辅助栈->MinStack
+394.字符串解码->stack(数字栈+字符串栈)->DecodeString
+
+8.20 7
+739.每日温度->stack(单调栈)->DailyTemperatures
+215.数组中的第K个最大元素->heap(快排)->FindKthLargest
+347.前K个高频元素->heap(小顶堆)->TopKFrequent
+295.数据流的中位数->heap(大顶堆和小顶堆结合)->MedianFinder
+121.买卖股票的最佳时机->greed->MaxProfit
+55.跳跃游戏->greed->CanJump
+45.跳跃游戏II->greed->Jump
+
+8.27 10
+70.爬楼梯->dynamicProgramming->Fib
+118.杨辉三角->dynamicProgramming->Generate
+198.打家劫舍->dynamicProgramming->Rob
+279.完全平方数->dynamicProgramming->NumSquares
+322.零钱兑换->dynamicProgramming->CoinChange
+139.单词拆分->dynamicProgramming+记忆化搜索->WordBreak
+300.最长递增子序列->dynamicProgramming+二分查找->LengthOfLIS
+152.乘积最大子数组->dynamicProgramming->MaxProduct
+416.分割等和子集->dynamicProgramming->CanPartition
+32.最长有效括号->dynamicProgramming->LongestValidParentheses
+扩展：
+983.最低票价->dynamicProgramming+贪心->MincostTickets
+91.解码方法->dynamicProgramming->NumDecodings
+639.解码方法II->dynamicProgramming->DecodeWaysII
+264.丑数II->dynamicProgramming+三指针->UglyNumberII
+467.环绕字符串中唯一的子字符串->dynamicProgramming->FindSubstringInWraproundString
+940.不同的子序列II->dynamicProgramming->DistinctSubseqII
+
+8.28 5
+62.不同路径->dynamicProgramming->2D->UniquePaths
+64.最小路径和->dynamicProgramming->2D->MinPathSum
+5.最长回文子串->dynamicProgramming->2D->LongestPalindrome
+1143.最长公共子序列->dynamicProgramming->2D->LongestCommonSubsequence
+72.编辑距离->dynamicProgramming->2D->MinDistance
+
+8.29 4
+136.只出现一次的数字->specialSkill(异或)->SingleNumber
+169.多数元素->specialSkill(中位数法)->MajorityElement
+75.颜色分类->specialSkill(三路快排)->SortColors
+287.寻找重复数->specialSkill(快慢指针)->FindDuplicate
+
+
+已经完成的题目数：97
